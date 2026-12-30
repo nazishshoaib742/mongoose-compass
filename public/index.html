@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Student Management System</h1></header>
+
+  <main>
+    <!-- Messages (success or error) appear here -->
+    <div id="message" class="message hidden"></div>
+
+    <!-- ADD / UPDATE FORM -->
+    <section class="card">
+      <h2 id="formTitle">Add Student</h2>
+      <form id="studentForm">
+        <input type="text" id="name" placeholder="Full name">
+        <input type="text" id="email" placeholder="Email">
+        <input type="number" id="age" placeholder="Age (16 to 60)">
+        <select id="department">
+          <option value="">Select department</option>
+          <option>IT</option>
+          <option>Computer Science</option>
+          <option>Software Engineering</option>
+        </select>
+        <input type="number" id="semester" placeholder="Semester (1 to 8)">
+        <div class="buttons">
+          <button type="submit" id="saveBtn">Add Student</button>
+          <button type="button" id="cancelBtn" class="gray hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- SEARCH, FILTER, SORT -->
+    <section class="card filters">
+      <input type="text" id="search" placeholder="Search by name">
+      <select id="filterDepartment">
+        <option value="">All departments</option>
+        <option>IT</option>
+        <option>Computer Science</option>
+        <option>Software Engineering</option>
+      </select>
+      <select id="filterSemester">
+        <option value="">All semesters</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6</option><option>7</option><option>8</option>
+      </select>
+      <select id="sort">
+        <option value="newest">Newest first</option>
+        <option value="name">Name A to Z</option>
+        <option value="-name">Name Z to A</option>
+        <option value="age">Age low to high</option>
+        <option value="-age">Age high to low</option>
+      </select>
+      <select id="limit">
+        <option value="5">5 per page</option>
+        <option value="10">10 per page</option>
+        <option value="15">15 per page</option>
+      </select>
+    </section>
+
+    <!-- STUDENT TABLE -->
+    <section class="card">
+      <p id="summary"></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Age</th><th>Department</th><th>Semester</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- PAGINATION -->
+      <div class="pager">
+        <button id="prevBtn">Previous</button>
+        <span id="pageInfo"></span>
+        <button id="nextBtn">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

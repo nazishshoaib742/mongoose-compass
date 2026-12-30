@@ -1,0 +1,28 @@
+{
+  "name": "mongoose-compass",
+  "version": "1.0.0",
+  "description": "Lessons 6 to 9 with MongoDB Compass",
+  "scripts": {
+    "check": "node check-connection.js",
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed.js",
+    "demo": "node validation-demo.js",
+    "lesson6": "node lesson6-crud.js",
+    "lesson7": "node lesson7-search.js",
+    "lesson8": "node lesson8-pagination.js",
+    "lesson9": "node lesson9-validation.js",
+    "dev6": "nodemon lesson6-crud.js",
+    "dev7": "nodemon lesson7-search.js",
+    "dev8": "nodemon lesson8-pagination.js",
+    "dev9": "nodemon lesson9-validation.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
